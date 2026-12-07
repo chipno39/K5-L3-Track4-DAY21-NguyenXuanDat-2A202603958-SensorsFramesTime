@@ -1,0 +1,53 @@
+{
+  "config": {
+    "image_size": [
+      1280,
+      720
+    ],
+    "board_corners": [
+      8,
+      6
+    ],
+    "square_m": 0.06,
+    "n_views": 15,
+    "n_trials": 12,
+    "pixel_noise_sigma_px": 0.3,
+    "true_intrinsics": {
+      "f": 800.0,
+      "cx": 640.0,
+      "cy": 360.0,
+      "k1": -0.15
+    }
+  },
+  "modes": {
+    "center_only": {
+      "train_rms_px_mean": 0.41036475455265115,
+      "train_rms_px_std": 0.003963973497786359,
+      "f_est_mean": 792.6612991884609,
+      "f_abs_err_px_mean": 30.22572384219303,
+      "f_abs_err_px_std": 17.036033092519457,
+      "f_abs_err_px_max": 63.86149500704221,
+      "f_rel_err_pct_mean": 3.778215480274129,
+      "k1_abs_err_mean": 0.024197661908388946,
+      "test_rms_full_px_mean": 16.673138208416137,
+      "test_rms_full_px_std": 5.45539552958735
+    },
+    "full_coverage": {
+      "train_rms_px_mean": 0.4154884051841474,
+      "train_rms_px_std": 0.0072030671913597055,
+      "f_est_mean": 797.4212986540725,
+      "f_abs_err_px_mean": 4.682328026377424,
+      "f_abs_err_px_std": 3.0348041150426783,
+      "f_abs_err_px_max": 8.861045850648566,
+      "f_rel_err_pct_mean": 0.585291003297178,
+      "k1_abs_err_mean": 0.0012579067112055166,
+      "test_rms_full_px_mean": 6.237668219989022,
+      "test_rms_full_px_std": 2.5365710508531074
+    }
+  },
+  "ratios_center_over_full": {
+    "f_abs_err_ratio": 6.46,
+    "k1_abs_err_ratio": 19.24,
+    "test_rms_full_ratio": 2.67
+  }
+}
